@@ -567,12 +567,157 @@
     .foot-grid{grid-template-columns:1fr;gap:28px}
   }
 </style>
+
+<style>
+/* Shahzain Beauty style refresh: clean Shopify look, white/black, Sale badges */
+:root{--bg:#ffffff;--surface:#fff;--ink:#121212;--muted:#5c5c5c;--teal:#121212;--teal-dark:#000;--teal-soft:#f3f3f3;--gold:#121212;--gold-dark:#121212;--gold-soft:#f3f3f3;--line:#e5e5e5;--shadow:none;--radius:8px}
+body{background:#fff;color:#121212;font-family:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px}
+h1,h2,.banner-title,.brand-name,.drawer-head h2,.empty b,.drawer-empty b,.routine-box h3,.pay-chip{font-family:"Outfit",system-ui,sans-serif;font-weight:600;letter-spacing:0}
+.wrap{width:min(1240px,100% - 40px)}
+.announce{background:#121212;color:#fff}
+.announce-in{padding:10px 0}
+.announce p{font-size:13.5px;letter-spacing:.04em}
+.announce strong{color:#fff;letter-spacing:.08em;font-size:13.5px}
+.announce a{background:transparent;color:#fff;text-decoration:underline;text-underline-offset:3px;padding:4px 6px;min-height:36px}
+.announce a:hover{background:transparent;color:#ddd}
+.topbar{box-shadow:none;border-bottom:1px solid #e5e5e5}
+.brand-mark{background:#121212;color:#fff;border:0;border-radius:50%}
+.brand-name{color:#121212;font-size:19px;letter-spacing:.06em}
+.brand-sub{color:#5c5c5c}
+.header-search input{background:#fff;border:1px solid #c9c9c9;border-radius:6px;min-height:48px}
+.header-search input:focus{border-color:#121212}
+.header-search button{background:#121212;border-radius:4px;width:40px;height:40px;min-height:40px}
+.bag-count{background:#121212;color:#fff}
+.nav-row{border-top:0}
+.nav-in{justify-content:flex-start}
+.nav-in a{color:#121212;font-weight:500;padding:10px 14px}
+.nav-in a:hover,.nav-in a.nav-strong{color:#121212;border-bottom-color:#121212}
+.banners{padding:0}
+.banners .wrap{width:100%}
+.carousel{border-radius:0;box-shadow:none;background:#f3f3f3}
+.banner{min-height:380px}
+.banner::before,.banner::after{display:none}
+.banner-teal,.banner-terra,.banner-gold,.banner-plum,.banner-sage{background:linear-gradient(100deg,#f7f3ee 0%,#efe7dc 55%,#e7ddd0 100%);color:#121212}
+.banner-tag{color:#121212!important;border-color:#121212;background:transparent;border-radius:999px}
+.banner-title{font-size:clamp(36px,4.6vw,56px);font-weight:600}
+.banner-cta{background:#121212;color:#fff;border-radius:6px;box-shadow:none}
+.banner-cta:hover{background:#333;text-decoration:none}
+.banner-card{border:0;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.12);transform:none!important}
+.pay-chip{background:#fff;color:#121212;border:1px solid #ddd;box-shadow:none;border-radius:6px;transform:none!important}
+.carousel-dot[aria-current="true"] span{background:#121212}
+.trust{padding:26px 0 6px}
+.trust-in{border:0;border-radius:0;background:#fff}
+.trust-item{justify-content:center;text-align:left}
+.trust-item + .trust-item{border-left:0}
+.trust-item .t-icon{background:#f3f3f3;color:#121212}
+.collection-tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:28px 0 4px}
+.collection-tile{position:relative;display:block;border-radius:8px;overflow:hidden;background:#f3f3f3;text-decoration:none;min-height:220px}
+.collection-tile img{width:100%;height:220px;object-fit:contain;background:#fff}
+.collection-tile span{position:absolute;left:18px;bottom:16px;background:#121212;color:#fff;font-weight:700;padding:10px 18px;border-radius:6px}
+section{padding:44px 0}
+.sec-head{justify-content:flex-start;text-align:left}
+.sec-head.center{justify-content:flex-start;text-align:left}
+.sec-head p{color:#5c5c5c}
+.gold-rule{display:none}
+h1{font-size:clamp(30px,3.6vw,40px)} h2{font-size:clamp(26px,3vw,34px)}
+.concern-head h2{margin:0}
+.concern-head p{margin:6px 0 18px;color:#5c5c5c}
+.chips{gap:8px}
+.chip{border:1px solid #c9c9c9;border-radius:999px;color:#121212;background:#fff;font-weight:500}
+.chip:hover{border-color:#121212;color:#121212}
+.chip[aria-pressed="true"]{background:#121212;border-color:#121212;color:#fff}
+.grid{gap:28px 18px}
+.product{border:0;border-radius:0;background:#fff}
+.product:hover{box-shadow:none}
+.product-art{background:#f4f4f4!important;border-radius:8px;padding:10px}
+.product-cat{display:none}
+.save-badge{top:auto;bottom:12px;left:12px;right:auto;background:#121212;color:#fff;border-radius:999px;box-shadow:none;font-size:11px;letter-spacing:.05em;padding:5px 11px}
+.product-body{padding:12px 2px 4px}
+.product-vendor{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#5c5c5c;margin:0 0 3px}
+.product h3{font-size:15.5px;font-weight:500;line-height:1.35;margin:0 0 6px}
+.product p{display:none}
+.price{margin-bottom:12px;font-size:15px}
+.price b.amount{display:inline;font-size:15.5px;font-weight:600;color:#121212}
+.compare-price{display:inline;color:#5c5c5c;font-size:15px;margin-right:8px}
+.save-line{display:block;color:#5c5c5c;font-size:12.5px;font-weight:500;margin-top:3px}
+.price span{font-size:12.5px}
+.card-ctas{grid-template-columns:1fr 1fr;gap:8px}
+.add-btn{background:#fff;color:#121212;border:1px solid #121212;border-radius:6px;font-weight:600}
+.add-btn:hover{background:#f3f3f3}
+.add-btn.added{background:#f3f3f3;color:#121212;border-color:#121212}
+.buy-btn{background:#121212;color:#fff;border:1px solid #121212;border-radius:6px;font-weight:600}
+.buy-btn:hover{background:#333;border-color:#333}
+.view-btn{color:#121212;text-decoration:underline;text-underline-offset:3px}
+.btn{border-radius:6px}
+.btn-solid{background:#121212}.btn-solid:hover{background:#333}
+.btn-ghost{border-color:#121212}
+.detail-sec{background:#fff;border:0}
+.detail{gap:44px}
+.detail-main{background:#f4f4f4!important;border-radius:8px}
+.detail-thumbs{grid-template-columns:repeat(6,1fr)}
+.thumb{background:#f4f4f4!important;border-radius:6px}
+.thumb[aria-pressed="true"]{border-color:#121212}
+.thumb:hover{border-color:#999}
+.buy-cat{color:#5c5c5c;letter-spacing:.12em}
+.buy h2{font-size:clamp(28px,3.2vw,40px);font-weight:600;line-height:1.2}
+.buy-price{border:0;padding:4px 0;margin:10px 0 16px}
+.buy-price b{font-size:18px;font-weight:600;color:#121212}
+.buy-price .compare-price{font-size:16px}
+.buy-price span{font-size:13px;color:#5c5c5c;margin-top:6px}
+.buy ul{color:#333}
+.buy li::marker{color:#121212}
+.qty-box{border:1px solid #c9c9c9;border-radius:6px}
+.buy-ctas{grid-template-columns:1fr;gap:10px}
+.buy-ctas .btn{min-height:52px;text-transform:none;font-size:15.5px}
+.buy-ctas .btn-solid{background:#fff;color:#121212;border:1px solid #121212}
+.buy-ctas .btn-solid:hover{background:#f3f3f3}
+.buy-ctas .buy-btn{background:#121212;color:#fff}
+.detail-trust{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px;border-top:1px solid #e5e5e5;padding-top:18px;text-align:center}
+.detail-trust div{font-size:12.5px;color:#333;line-height:1.35}
+.detail-trust b{display:block;font-size:13px;color:#121212}
+.buy-note{background:#f3f3f3;color:#121212;border-radius:6px}
+.routine{background:#f6f6f6;color:#121212}
+.routine .sec-head p,.routine-box > p,.steps span{color:#5c5c5c}
+.routine-box{border:1px solid #e5e5e5;background:#fff}
+.routine-box h3 svg{color:#121212}
+.steps li{border-top:1px solid #e5e5e5}
+.steps .n{color:#121212;font-family:"Outfit",sans-serif}
+.order-step,.empty{border:1px solid #e5e5e5;border-radius:8px}
+.order-step .icon{background:#f3f3f3;color:#121212}
+.pay-tags span{background:#f3f3f3;color:#121212}
+.about-cols a,.about-sec .about-price{color:#121212}
+.about-product{border-top:1px solid #121212}
+.help-sec{border-top:1px solid #e5e5e5}
+.accordions details,.accordions details:first-child{border-color:#e5e5e5}
+.accordions summary::after{border-color:#121212}
+footer{background:#f6f6f6;color:#333;border-top:1px solid #e5e5e5}
+footer .brand-name{color:#121212} footer .brand-sub{color:#5c5c5c}
+.foot-grid h3{color:#121212}
+.foot-grid ul a,.foot-grid ul button{color:#333}
+.foot-grid ul a:hover,.foot-grid ul button:hover{color:#000}
+footer a.wa-link{color:#121212;text-decoration:underline}
+.foot-bottom{border-top:1px solid #e5e5e5}
+.drawer-head,.drawer-foot{background:#fff}
+.field input,.field textarea{background:#fff;border:1px solid #c9c9c9;border-radius:6px}
+.field input:focus,.field textarea:focus{outline-color:#121212;border-color:#121212}
+.toast{background:#121212}
+@media (max-width:760px){
+ .collection-tiles{grid-template-columns:1fr}
+ .detail-trust{grid-template-columns:repeat(2,1fr)}
+ .banner-copy{padding:34px 24px 8px}
+ .grid{gap:22px 12px}
+}
+@media (max-width:430px){
+ .card-ctas{grid-template-columns:1fr}
+ .buy-ctas{grid-template-columns:1fr}
+}
+</style>
 </head>
 <body>
 
 <div class="announce">
   <div class="wrap announce-in">
-    <p><strong>GRAND OPENING</strong><span>COSRX Low pH Good Morning Gel Cleanser — 150ml for Rs 3,899</span></p>
+    <p><strong>UP TO 30% OFF ALL PRODUCTS</strong><span>Cash on Delivery available across Pakistan</span></p>
     <a href="#shop">Shop now</a>
   </div>
 </div>
@@ -711,11 +856,19 @@
     </div>
   </div>
 
+  
+  <div class="wrap">
+    <div class="collection-tiles">
+      <a class="collection-tile" href="#shop" data-cat-link="Serums &amp; Toners"><img src="https://cdn.shopify.com/s/files/1/0805/8555/6073/files/anua-niacinamide-10-txa-4-serum-30ml.jpg?v=1797037865" alt="Skincare products" loading="lazy" decoding="async"><span>Skincare</span></a>
+      <a class="collection-tile" href="#shop" data-cat-link="Hair Care"><img src="https://cdn.shopify.com/s/files/1/0805/8555/6073/files/shiseido-fino-premium-touch-shampoo-550ml.jpg?v=1797019806" alt="Hair care products" loading="lazy" decoding="async"><span>Haircare</span></a>
+    </div>
+  </div>
+
   <section id="shop">
     <div class="wrap">
       <div class="sec-head">
-        <div><h1>SHOAIB REVIEW — beauty &amp; skincare store in Pakistan</h1></div>
-        <p>Shop skincare products online in Pakistan: two real products are here with their final prices — the COSRX Low pH cleanser and the Embryolisse Sensitive cream. Coming-soon items show no price until their products are final.</p>
+        <div class="concern-head"><h2>Shop by Concern</h2><p>Apni skin ki zaroorat ke hisab se product chunein</p><h1>Shop All Products</h1></div>
+        <p>68 original skincare, hair care and body care products — sale prices with the exact saving on every product. Order on WhatsApp, pay Cash on Delivery, JazzCash or Easypaisa.</p>
       </div>
 
       <div class="shop-tools">
@@ -755,6 +908,7 @@
             <button class="btn btn-solid" id="detailAdd" type="button">Add to Cart</button>
             <button class="btn buy-btn" id="detailOrder" type="button">Buy Now</button>
           </div>
+          <div class="detail-trust"><div><b>100% Original</b>Products as shown</div><div><b>Cash on Delivery</b>Pay at your door</div><div><b>JazzCash / Easypaisa</b>Easy mobile payment</div><div><b>WhatsApp Order</b>0323 2827906</div></div>
           <p class="buy-note"><b>Ordering on WhatsApp:</b> your list and delivery details open ready to send to <span class="wa-number">0323 2827906</span>.</p>
         </div>
       </div>
@@ -1201,7 +1355,7 @@
   }
   function saveBadge(p){
     var pct = savePct(p);
-    return pct ? '<span class="save-badge">Save '+pct+'%</span>' : '';
+    return pct ? '<span class="save-badge">Sale &middot; Save '+pct+'%</span>' : '';
   }
   function compareHTML(p){
     return savePct(p)
@@ -1211,8 +1365,8 @@
   }
   function priceHTML(p){
     return p.price
-      ? '<div class="price"><b class="amount">'+money(p.price)+'</b>' +
-        compareHTML(p) +
+      ? '<div class="price">' + compareHTML(p) +
+        '<b class="amount">'+money(p.price)+'</b>' +
         
         '<span>'+esc(p.size || "")+'</span></div>'
       : '<div class="price"><b>Price coming soon</b><span>To be announced with the real product</span></div>';
@@ -1250,6 +1404,7 @@
         '<span class="product-cat">'+esc(p.cat)+'</span>' + saveBadge(p) + art(p) +
       '</button>' +
       '<div class="product-body">' +
+        '<p class="product-vendor">'+esc(p.cat)+'</p>' +
         '<h3>'+esc(p.name)+'</h3>' +
         '<p>'+esc(p.desc)+'</p>' +
         priceHTML(p) +
@@ -1282,8 +1437,7 @@
     document.getElementById("crumbName").textContent = p.name;
     document.getElementById("detailDesc").textContent = p.desc;
     document.getElementById("detailPrice").innerHTML = p.price
-      ? '<b>'+money(p.price)+'</b>' +
-        compareHTML(p) +
+      ? compareHTML(p) + '<b>'+money(p.price)+'</b>' +
         
         '<span>'+esc(p.size || "")+' · Delivery charges are confirmed on WhatsApp.</span>'
       : '<b>Price to be announced soon</b><span>The real product, photo and price will appear here — no price is shown until it is final.</span>';
