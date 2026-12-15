@@ -711,6 +711,68 @@ footer a.wa-link{color:#121212;text-decoration:underline}
  .card-ctas{grid-template-columns:1fr}
  .buy-ctas{grid-template-columns:1fr}
 }
+
+  /* ===== Shopify-style checkout page (same-to-same as screenshot) ===== */
+  .checkout-page{position:fixed;inset:0;z-index:80;background:#fff;color:#1a1a1a;overflow-y:auto;-webkit-overflow-scrolling:touch;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .checkout-page[hidden]{display:none}
+  .co-wrap{max-width:640px;margin:0 auto;padding:0 0 40px}
+  .co-store{padding:22px 20px 16px}
+  .co-store button{background:none;border:0;padding:0;font:inherit;font-size:21px;font-weight:600;color:#1a1a1a;cursor:pointer;letter-spacing:.01em}
+  .co-summary-bar{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#f6f6f6;border:0;border-top:1px solid #e3e3e3;border-bottom:1px solid #e3e3e3;padding:15px 20px;font:inherit;cursor:pointer}
+  .co-summary-bar .co-sum-label{color:#1773b0;font-size:15px;display:flex;align-items:center;gap:6px}
+  .co-summary-bar .co-sum-total{font-size:17px;font-weight:600;color:#1a1a1a}
+  .co-chev{display:inline-block;transition:transform .2s;font-size:12px}
+  .co-summary-bar[aria-expanded="true"] .co-chev{transform:rotate(180deg)}
+  .co-summary-body{background:#fafafa;border-bottom:1px solid #e3e3e3;padding:6px 20px 16px}
+  .co-summary-body[hidden]{display:none}
+  .co-item{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #ececec}
+  .co-item-thumb{position:relative;flex:0 0 62px;width:62px;height:62px;border:1px solid #e3e3e3;border-radius:8px;overflow:hidden;background:#f6f6f6;display:flex;align-items:center;justify-content:center}
+  .co-item-thumb img{width:100%;height:100%;object-fit:contain}
+  .co-item-qty{position:absolute;top:-2px;right:-2px;background:#666;color:#fff;font-size:12px;font-weight:600;min-width:20px;height:20px;border-radius:999px;display:flex;align-items:center;justify-content:center;padding:0 5px;z-index:2}
+  .co-item-name{flex:1;font-size:14.5px;line-height:1.4}
+  .co-item-price{font-size:14.5px;font-weight:500;white-space:nowrap}
+  .co-sum-row{display:flex;justify-content:space-between;gap:16px;padding:7px 0;font-size:14.5px;color:#333}
+  .co-sum-row.co-sum-grand{font-size:16px;font-weight:600;color:#1a1a1a;border-top:1px solid #e3e3e3;margin-top:6px;padding-top:12px}
+  .co-section{padding:26px 20px 0}
+  .co-section h2{font-size:20px;font-weight:600;margin:0 0 16px;font-family:inherit;letter-spacing:0}
+  .co-contact-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+  .co-contact-head h2{margin-bottom:16px}
+  .co-signin{color:#1773b0;font-size:14.5px;text-decoration:underline;white-space:nowrap}
+  .co-field{margin:0 0 14px;position:relative}
+  .co-row{display:flex;gap:12px}
+  .co-row .co-field{flex:1;min-width:0}
+  .co-field input,.co-field select{width:100%;box-sizing:border-box;padding:15px 14px;border:1px solid #d9d9d9;border-radius:8px;font:inherit;font-size:15.5px;color:#1a1a1a;background:#fff;outline:none;appearance:none;-webkit-appearance:none}
+  .co-field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23666' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+  .co-field input:focus,.co-field select:focus{border-color:#1773b0;box-shadow:0 0 0 1px #1773b0}
+  .co-field input::placeholder{color:#8a8a8a}
+  .co-field .co-float-label{display:block;font-size:12px;color:#666;margin:0 0 5px}
+  .co-field input[aria-invalid="true"]{border-color:#d72c0d;box-shadow:0 0 0 1px #d72c0d}
+  .co-error{color:#d72c0d;font-size:13.5px;margin:6px 0 0}
+  .co-error[hidden]{display:none}
+  .co-check{display:flex;align-items:center;gap:10px;font-size:14.5px;color:#333;margin:2px 0 6px;cursor:pointer}
+  .co-check input{width:18px;height:18px;accent-color:#1773b0;flex:0 0 auto}
+  .co-sub{font-size:14px;color:#666;margin:-8px 0 16px}
+  .co-option{display:flex;align-items:flex-start;gap:12px;border:1px solid #d9d9d9;border-radius:8px;padding:16px;margin:0 0 0;cursor:pointer;background:#fff}
+  .co-option + .co-option{margin-top:-1px}
+  .co-option input{width:19px;height:19px;margin:1px 0 0;accent-color:#1773b0;flex:0 0 auto}
+  .co-option:has(input:checked){border-color:#1773b0;background:#f0f5ff;position:relative;z-index:1}
+  .co-option-main{flex:1}
+  .co-option-title{font-size:15.5px;font-weight:600;display:flex;justify-content:space-between;gap:14px}
+  .co-option-desc{font-size:13.5px;color:#555;line-height:1.5;margin-top:3px}
+  .co-total-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px 20px 0}
+  .co-total-left{display:flex;align-items:center;gap:12px}
+  .co-total-left b{font-size:19px;display:block}
+  .co-total-left span{font-size:13.5px;color:#666}
+  .co-total-thumb{width:46px;height:46px;border:1px solid #e3e3e3;border-radius:8px;overflow:hidden;background:#f6f6f6;display:flex;align-items:center;justify-content:center}
+  .co-total-thumb img{width:100%;height:100%;object-fit:contain}
+  .co-total-right{font-size:19px;font-weight:600;white-space:nowrap}
+  .co-total-right small{font-size:12px;color:#666;font-weight:500;background:#f0f0f0;border-radius:4px;padding:2px 5px;margin-right:6px;vertical-align:2px}
+  .co-complete{display:block;width:calc(100% - 40px);margin:22px 20px 0;background:#0b5ed7;color:#fff;border:0;border-radius:8px;padding:17px;font:inherit;font-size:16.5px;font-weight:600;cursor:pointer}
+  .co-complete:hover{background:#0a53be}
+  .co-return{display:block;text-align:center;margin:18px 20px 0;color:#1773b0;font-size:15px;background:none;border:0;font:inherit;cursor:pointer;width:calc(100% - 40px)}
+  .co-confirm{margin:22px 20px 0;border:1px solid #b7dfc2;background:#eefaf1;color:#14532d;border-radius:8px;padding:16px;font-size:15px;line-height:1.55}
+  .co-confirm[hidden]{display:none}
+  @media (max-width:480px){.co-row{gap:10px}.co-store button{font-size:19px}}
 </style>
 </head>
 <body>
@@ -1127,44 +1189,137 @@ footer a.wa-link{color:#121212;text-decoration:underline}
   </div>
   <div class="drawer-body" id="drawerBody">
     <div class="drawer-items" id="drawerItems"></div>
-    <form class="delivery" id="deliveryForm" novalidate hidden>
-      <h3>Delivery details</h3>
-      <p>Write your details here first — then your order will open in WhatsApp, ready to send.</p>
-      <div class="field">
-        <label for="customerName">Full name <span class="req" aria-hidden="true">*</span></label>
-        <input id="customerName" name="name" type="text" autocomplete="name" placeholder="Your full name" required aria-describedby="customerNameError">
-        <p class="field-error" id="customerNameError" hidden></p>
-      </div>
-      <div class="field">
-        <label for="customerPhone">Phone number <span class="req" aria-hidden="true">*</span></label>
-        <input id="customerPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="03xx xxxxxxx" required aria-describedby="customerPhoneError">
-        <p class="field-error" id="customerPhoneError" hidden></p>
-      </div>
-      <div class="field">
-        <label for="customerAddress">Complete address <span class="req" aria-hidden="true">*</span></label>
-        <textarea id="customerAddress" name="address" rows="3" autocomplete="street-address" placeholder="House number, street, area / block…" required aria-describedby="customerAddressError"></textarea>
-        <p class="field-error" id="customerAddressError" hidden></p>
-      </div>
-      <div class="field">
-        <label for="customerNearby">Nearby place / landmark <span class="req" aria-hidden="true">*</span></label>
-        <input id="customerNearby" name="nearby" type="text" placeholder="Near Main Bazaar, a school, a well-known place…" required aria-describedby="customerNearbyError">
-        <p class="field-error" id="customerNearbyError" hidden></p>
-      </div>
-      <div class="field">
-        <label for="customerCity">City <span class="req" aria-hidden="true">*</span></label>
-        <input id="customerCity" name="city" type="text" autocomplete="address-level2" placeholder="e.g. Lahore" required aria-describedby="customerCityError">
-        <p class="field-error" id="customerCityError" hidden></p>
-      </div>
-    </form>
   </div>
   <div class="drawer-foot" id="drawerFoot">
     <p class="cart-total" id="drawerTotal" hidden></p>
-    <p class="note">Tap Order on WhatsApp and WhatsApp will open with your list and delivery details ready to send to <span class="wa-number">0323 2827906</span>. Delivery charges and payment will be confirmed there.</p>
-    <a class="btn btn-whatsapp" id="whatsappOrder" href="https://wa.me/923232827906?text=Hello%20SHOAIB%20REVIEW%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+    <p class="note">Delivery Rs 300 all over Pakistan. Cash on Delivery, JazzCash and Easypaisa available.</p>
+    <button class="btn btn-solid" id="checkoutBtn" type="button">Checkout</button>
     <button class="btn btn-ghost" id="copyList" type="button">Copy list</button>
     <button class="clear-btn" id="clearList" type="button">Clear whole list</button>
   </div>
 </aside>
+
+
+<section class="checkout-page" id="checkoutPage" hidden aria-label="Checkout">
+  <div class="co-wrap">
+    <div class="co-store"><button type="button" id="coStoreName">SHOAIB REVIEW</button></div>
+    <button type="button" class="co-summary-bar" id="coSummaryToggle" aria-expanded="false" aria-controls="coSummaryBody">
+      <span class="co-sum-label">Order summary <span class="co-chev" aria-hidden="true">&#9662;</span></span>
+      <span class="co-sum-total" id="coSummaryTotal">Rs 0.00</span>
+    </button>
+    <div class="co-summary-body" id="coSummaryBody" hidden>
+      <div id="coItems"></div>
+      <div class="co-sum-row"><span>Subtotal</span><span id="coSubtotal">Rs 0.00</span></div>
+      <div class="co-sum-row"><span>Shipping</span><span id="coShipping">Rs 300.00</span></div>
+      <div class="co-sum-row co-sum-grand"><span>Total</span><span id="coGrandTotal">Rs 0.00</span></div>
+    </div>
+
+    <form id="checkoutForm" novalidate>
+      <div class="co-section">
+        <div class="co-contact-head"><h2>Contact</h2><a class="co-signin" href="#" id="coSignIn">Sign in</a></div>
+        <div class="co-field">
+          <input id="coEmail" name="email" type="email" autocomplete="email" placeholder="Email" aria-describedby="coEmailError">
+          <p class="co-error" id="coEmailError" hidden></p>
+        </div>
+        <label class="co-check"><input type="checkbox" id="coNews"> Email me with news and offers</label>
+      </div>
+
+      <div class="co-section">
+        <h2>Delivery</h2>
+        <div class="co-field">
+          <label class="co-float-label" for="coCountry">Country/Region</label>
+          <select id="coCountry" name="country"><option selected>Pakistan</option></select>
+        </div>
+        <div class="co-row">
+          <div class="co-field">
+            <input id="coFirst" name="firstName" type="text" autocomplete="given-name" placeholder="First name" aria-describedby="coFirstError">
+            <p class="co-error" id="coFirstError" hidden></p>
+          </div>
+          <div class="co-field">
+            <input id="coLast" name="lastName" type="text" autocomplete="family-name" placeholder="Last name">
+          </div>
+        </div>
+        <div class="co-field">
+          <input id="coAddress" name="address" type="text" autocomplete="street-address" placeholder="Address" aria-describedby="coAddressError">
+          <p class="co-error" id="coAddressError" hidden></p>
+        </div>
+        <div class="co-field">
+          <input id="coLandmark" name="landmark" type="text" placeholder="Nearby landmark" aria-describedby="coLandmarkError">
+          <p class="co-error" id="coLandmarkError" hidden></p>
+        </div>
+        <div class="co-field">
+          <input id="coApartment" name="apartment" type="text" autocomplete="address-line2" placeholder="Apartment, suite, etc. (optional)">
+        </div>
+        <div class="co-row">
+          <div class="co-field">
+            <input id="coCity" name="city" type="text" autocomplete="address-level2" placeholder="City" aria-describedby="coCityError">
+            <p class="co-error" id="coCityError" hidden></p>
+          </div>
+          <div class="co-field">
+            <input id="coPostal" name="postal" type="text" autocomplete="postal-code" placeholder="Postal code">
+          </div>
+        </div>
+        <div class="co-field">
+          <input id="coPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Phone" aria-describedby="coPhoneError">
+          <p class="co-error" id="coPhoneError" hidden></p>
+        </div>
+        <label class="co-check"><input type="checkbox" id="coSave"> Save this information for next time</label>
+      </div>
+
+      <div class="co-section">
+        <h2>Shipping method</h2>
+        <label class="co-option">
+          <input type="radio" name="coShipping" value="Standard Delivery" checked>
+          <span class="co-option-main">
+            <span class="co-option-title"><span>Standard Delivery</span><span>Rs 300.00</span></span>
+            <span class="co-option-desc">3 to 5 business days<br>Delivery all over Pakistan. Cash on Delivery available.</span>
+          </span>
+        </label>
+      </div>
+
+      <div class="co-section">
+        <h2>Payment</h2>
+        <p class="co-sub">All transactions are secure and encrypted.</p>
+        <label class="co-option">
+          <input type="radio" name="coPayment" value="Cash on Delivery (COD)" checked>
+          <span class="co-option-main"><span class="co-option-title"><span>Cash on Delivery (COD)</span></span></span>
+        </label>
+        <label class="co-option">
+          <input type="radio" name="coPayment" value="JazzCash">
+          <span class="co-option-main"><span class="co-option-title"><span>JazzCash</span></span></span>
+        </label>
+        <label class="co-option">
+          <input type="radio" name="coPayment" value="Easypaisa">
+          <span class="co-option-main"><span class="co-option-title"><span>Easypaisa</span></span></span>
+        </label>
+      </div>
+
+      <div class="co-section">
+        <h2>Billing address</h2>
+        <label class="co-option">
+          <input type="radio" name="coBilling" value="Same as shipping address" checked>
+          <span class="co-option-main"><span class="co-option-title"><span>Same as shipping address</span></span></span>
+        </label>
+        <label class="co-option">
+          <input type="radio" name="coBilling" value="Use a different billing address">
+          <span class="co-option-main"><span class="co-option-title"><span>Use a different billing address</span></span></span>
+        </label>
+      </div>
+
+      <div class="co-total-row">
+        <div class="co-total-left">
+          <span class="co-total-thumb" id="coTotalThumb"></span>
+          <span><b>Total</b><span id="coItemCount">0 items</span></span>
+        </div>
+        <div class="co-total-right"><small>PKR</small><span id="coBottomTotal">Rs 0.00</span></div>
+      </div>
+
+      <div class="co-confirm" id="coConfirm" hidden>Your order has been sent on WhatsApp. We will confirm shortly.</div>
+      <button type="submit" class="co-complete" id="coComplete">Complete order</button>
+      <button type="button" class="co-return" id="coReturn">&#8592; Return to store</button>
+    </form>
+  </div>
+</section>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -1332,28 +1487,15 @@ footer a.wa-link{color:#121212;text-decoration:underline}
   var drawerFoot = document.getElementById("drawerFoot");
   var toastEl = document.getElementById("toast");
   var toastTimer = null;
-  var deliveryForm = document.getElementById("deliveryForm");
-  var whatsappOrder = document.getElementById("whatsappOrder");
-  /* Delivery details live only in this page visit — they go into the
-     WhatsApp message the customer sends, nowhere else. */
-  var detailFields = [
-    { el: document.getElementById("customerName"), label: "Full name",
-      empty: "Please write your full name." },
-    { el: document.getElementById("customerPhone"), label: "Phone number",
-      empty: "Please write your phone number." },
-    { el: document.getElementById("customerAddress"), label: "Complete address",
-      empty: "Please write your complete address." },
-    { el: document.getElementById("customerNearby"), label: "Nearby place / landmark",
-      empty: "Please write a nearby place or landmark." },
-    { el: document.getElementById("customerCity"), label: "City",
-      empty: "Please write your city." }
-  ];
+  var checkoutPage = document.getElementById("checkoutPage");
+  var DELIVERY_FEE = 300;
 
   function esc(s){ return s.replace(/[&<>"']/g, function(ch){
     return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]; }); }
   function byId(id){ for(var i=0;i<PRODUCTS.length;i++) if(PRODUCTS[i].id===id) return PRODUCTS[i]; return null; }
   function bagTotal(){ var n=0; for(var k in bag) n+=bag[k]; return n; }
   function money(n){ return "Rs " + n.toLocaleString("en-US"); }
+  function money2(n){ return "Rs " + n.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}); }
   function savePct(p){
     return (p.price && p.comparePrice && p.comparePrice > p.price)
       ? Math.round((1 - p.price / p.comparePrice) * 100) : 0;
@@ -1464,61 +1606,145 @@ footer a.wa-link{color:#121212;text-decoration:underline}
     return Object.keys(bag).filter(function(id){ return bag[id] > 0; });
   }
 
-  function updateWhatsAppLink(){
-    var ids = bagIds();
-    if(!ids.length) return;
-    var total = pricedTotal(ids);
-    var waText = "Hello SHOAIB REVIEW, I want to place an order:\n" +
-      ids.map(itemLine).join("\n") +
-      (total ? "\n\nPriced items total: " + money(total) : "") +
-      "\n\nDelivery details:\n" + detailFields.map(function(f){
-        return f.label + ": " + f.el.value.trim();
-      }).join("\n") + "\n\nPlease confirm the delivery charges and payment.";
-    whatsappOrder.href = "https://wa.me/923232827906?text=" + encodeURIComponent(waText);
+  /* ===== Shopify-style checkout ===== */
+  function coEl(id){ return document.getElementById(id); }
+  var coFields = [
+    { id:"coEmail", required:false, msg:"Enter a valid email address." },
+    { id:"coFirst", required:true, msg:"Enter a first name." },
+    { id:"coAddress", required:true, msg:"Enter an address." },
+    { id:"coLandmark", required:true, msg:"Enter a nearby landmark." },
+    { id:"coCity", required:true, msg:"Enter a city." },
+    { id:"coPhone", required:true, msg:"Enter a phone number." }
+  ];
+  function setCoError(field, msg){
+    var el = coEl(field.id), err = coEl(field.id + "Error");
+    if(err){ err.textContent = msg || ""; err.hidden = !msg; }
+    if(msg) el.setAttribute("aria-invalid","true"); else el.removeAttribute("aria-invalid");
   }
-
-  function setFieldError(field, msg){
-    var errorEl = document.getElementById(field.el.id + "Error");
-    errorEl.textContent = msg || "";
-    errorEl.hidden = !msg;
-    if(msg) field.el.setAttribute("aria-invalid", "true");
-    else field.el.removeAttribute("aria-invalid");
-  }
-
-  /* Returns the first field that still needs attention, or null. */
-  function validateDetails(){
+  function validateCheckout(){
     var firstBad = null;
-    detailFields.forEach(function(f){
-      var value = f.el.value.trim();
-      var msg = "";
-      if(!value){
-        msg = f.empty;
-      } else if(f.el.id === "customerPhone" &&
-                !/^\+?\d{10,15}$/.test(value.replace(/[\s()\-]/g, ""))){
-        msg = "Please write a valid phone number, for example 03xx xxxxxxx.";
-      }
-      setFieldError(f, msg);
+    coFields.forEach(function(f){
+      var value = coEl(f.id).value.trim(), msg = "";
+      if(f.required && !value) msg = f.msg;
+      else if(f.id === "coEmail" && value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) msg = f.msg;
+      else if(f.id === "coPhone" && value && !/^\+?\d{10,15}$/.test(value.replace(/[\s()\-]/g,"")))
+        msg = "Enter a valid phone number, for example 03xx xxxxxxx.";
+      setCoError(f, msg);
       if(msg && !firstBad) firstBad = f;
     });
     return firstBad;
   }
+  function renderCheckout(){
+    var ids = bagIds(), subtotal = pricedTotal(ids), total = subtotal + DELIVERY_FEE, count = bagTotal();
+    coEl("coSummaryTotal").textContent = money2(total);
+    coEl("coSubtotal").textContent = money2(subtotal);
+    coEl("coShipping").textContent = money2(DELIVERY_FEE);
+    coEl("coGrandTotal").textContent = money2(total);
+    coEl("coBottomTotal").textContent = money2(total);
+    coEl("coItemCount").textContent = count + (count === 1 ? " item" : " items");
+    coEl("coItems").innerHTML = ids.map(function(id){
+      var p = byId(id);
+      return '<div class="co-item"><span class="co-item-thumb" style="background:'+p.tint+'">' +
+        '<span class="co-item-qty">'+bag[id]+'</span>' + art(p) + '</span>' +
+        '<span class="co-item-name">'+esc(p.name)+'</span>' +
+        '<span class="co-item-price">'+money2((p.price||0)*bag[id])+'</span></div>';
+    }).join("");
+    coEl("coTotalThumb").innerHTML = ids.length ? art(byId(ids[0])) : "";
+  }
+  function loadSavedCheckout(){
+    try{
+      var saved = JSON.parse(localStorage.getItem("shoaibReviewCheckout") || "null");
+      if(!saved) return;
+      ["coEmail","coFirst","coLast","coAddress","coLandmark","coApartment","coCity","coPostal","coPhone"]
+        .forEach(function(id){ if(saved[id]) coEl(id).value = saved[id]; });
+      coEl("coSave").checked = true;
+    }catch(e){}
+  }
+  function openCheckout(){
+    if(!bagIds().length){
+      document.getElementById("shop").scrollIntoView();
+      toast("Choose your products first");
+      return;
+    }
+    closeDrawer();
+    loadSavedCheckout();
+    renderCheckout();
+    coEl("coConfirm").hidden = true;
+    checkoutPage.hidden = false;
+    checkoutPage.scrollTop = 0;
+    document.body.style.overflow = "hidden";
+    if(window.history && history.replaceState) history.replaceState(null,"","#checkout");
+  }
+  function closeCheckout(){
+    checkoutPage.hidden = true;
+    document.body.style.overflow = "";
+    if(window.history && history.replaceState) history.replaceState(null,"","#shop");
+  }
+  coEl("coSummaryToggle").addEventListener("click", function(){
+    var body = coEl("coSummaryBody"), open = body.hidden;
+    body.hidden = !open;
+    this.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  coEl("coStoreName").addEventListener("click", closeCheckout);
+  coEl("coReturn").addEventListener("click", closeCheckout);
+  coEl("coSignIn").addEventListener("click", function(e){ e.preventDefault(); toast("No account needed — just complete your order below"); });
+  coFields.forEach(function(f){
+    coEl(f.id).addEventListener("input", function(){ setCoError(f,""); });
+  });
+  coEl("checkoutForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var bad = validateCheckout();
+    if(bad){
+      var el = coEl(bad.id);
+      el.scrollIntoView({ block:"center" });
+      el.focus({ preventScroll:true });
+      toast("Please complete the highlighted fields");
+      return;
+    }
+    var ids = bagIds(), subtotal = pricedTotal(ids), total = subtotal + DELIVERY_FEE;
+    var payment = document.querySelector('input[name="coPayment"]:checked').value;
+    var name = (coEl("coFirst").value.trim() + " " + coEl("coLast").value.trim()).trim();
+    if(coEl("coSave").checked){
+      try{
+        var save = {};
+        ["coEmail","coFirst","coLast","coAddress","coLandmark","coApartment","coCity","coPostal","coPhone"]
+          .forEach(function(id){ save[id] = coEl(id).value.trim(); });
+        localStorage.setItem("shoaibReviewCheckout", JSON.stringify(save));
+      }catch(err){}
+    }
+    var lines = ["Hello SHOAIB REVIEW, I want to place an order:", ""];
+    ids.forEach(function(id){ lines.push(itemLine(id)); });
+    lines.push("", "Subtotal: " + money2(subtotal),
+      "Delivery (Standard Delivery): " + money2(DELIVERY_FEE),
+      "Total: " + money2(total),
+      "Payment: " + payment, "",
+      "Name: " + name,
+      "Phone: " + coEl("coPhone").value.trim());
+    if(coEl("coEmail").value.trim()) lines.push("Email: " + coEl("coEmail").value.trim());
+    lines.push("Address: " + coEl("coAddress").value.trim(),
+      "Nearby landmark: " + coEl("coLandmark").value.trim());
+    if(coEl("coApartment").value.trim()) lines.push("Apartment/suite: " + coEl("coApartment").value.trim());
+    lines.push("City: " + coEl("coCity").value.trim());
+    if(coEl("coPostal").value.trim()) lines.push("Postal code: " + coEl("coPostal").value.trim());
+    lines.push("Country: Pakistan", "", "Please confirm my order. Thank you!");
+    window.open("https://wa.me/923232827906?text=" + encodeURIComponent(lines.join("\n")), "_blank");
+    coEl("coConfirm").hidden = false;
+    coEl("coConfirm").scrollIntoView({ block:"center" });
+  });
 
   function renderBag(){
     bagCount.textContent = bagTotal();
     var ids = bagIds();
     if(!ids.length){
       drawerItems.innerHTML = '<div class="drawer-empty"><b>Your list is empty</b>Add anything you like from the catalogue here.</div>';
-      deliveryForm.hidden = true;
       drawerFoot.style.display = "none";
       return;
     }
-    deliveryForm.hidden = false;
     drawerFoot.style.display = "";
-    updateWhatsAppLink();
     var total = pricedTotal(ids);
     var totalEl = document.getElementById("drawerTotal");
     totalEl.hidden = !total;
-    totalEl.innerHTML = total ? '<span>Priced items total</span><span>'+money(total)+'</span>' : '';
+    totalEl.innerHTML = total ? '<span>Subtotal</span><span>'+money(total)+'</span>' : '';
     drawerItems.innerHTML = ids.map(function(id){
       var p = byId(id);
       return '<div class="bag-item">' +
@@ -1558,9 +1784,7 @@ footer a.wa-link{color:#121212;text-decoration:underline}
       var bid = buy.getAttribute("data-buy");
       bag[bid] = (bag[bid] || 0) + 1;
       refresh();
-      openDrawer();
-      deliveryForm.scrollIntoView({ block: "start" });
-      detailFields[0].el.focus({ preventScroll: true });
+      openCheckout();
       return;
     }
     var view = e.target.closest("[data-view]");
@@ -1603,9 +1827,7 @@ footer a.wa-link{color:#121212;text-decoration:underline}
   document.getElementById("detailOrder").addEventListener("click", function(){
     bag[selectedId] = (bag[selectedId] || 0) + detailQty;
     refresh();
-    openDrawer();
-    deliveryForm.scrollIntoView({ block: "start" });
-    detailFields[0].el.focus({ preventScroll: true });
+    openCheckout();
   });
 
   drawerItems.addEventListener("click", function(e){
@@ -1634,38 +1856,15 @@ footer a.wa-link{color:#121212;text-decoration:underline}
   document.getElementById("closeBag").addEventListener("click", closeDrawer);
   scrim.addEventListener("click", closeDrawer);
   document.addEventListener("keydown", function(e){
-    if(e.key === "Escape" && drawer.classList.contains("open")) closeDrawer();
+    if(e.key === "Escape" && !checkoutPage.hidden) closeCheckout();
+    else if(e.key === "Escape" && drawer.classList.contains("open")) closeDrawer();
   });
 
   document.getElementById("clearList").addEventListener("click", function(){
     bag = {}; refresh(); toast("List cleared");
   });
 
-  /* WhatsApp only opens once the delivery details are written. */
-  detailFields.forEach(function(f){
-    f.el.addEventListener("input", function(){
-      setFieldError(f, "");
-      updateWhatsAppLink();
-    });
-  });
-
-  function requireDetails(){
-    var bad = validateDetails();
-    if(!bad){ updateWhatsAppLink(); return true; }
-    bad.el.scrollIntoView({ block: "center" });
-    bad.el.focus({ preventScroll: true });
-    toast("Please write your delivery details first");
-    return false;
-  }
-
-  whatsappOrder.addEventListener("click", function(e){
-    if(!requireDetails()) e.preventDefault();
-  });
-
-  deliveryForm.addEventListener("submit", function(e){
-    e.preventDefault();
-    if(requireDetails()) whatsappOrder.click();
-  });
+  document.getElementById("checkoutBtn").addEventListener("click", openCheckout);
 
   /* Every other order button leads to the same list and details first. */
   Array.prototype.forEach.call(document.querySelectorAll("[data-order-start]"), function(link){
@@ -1673,12 +1872,10 @@ footer a.wa-link{color:#121212;text-decoration:underline}
       e.preventDefault();
       if(!bagIds().length){
         document.getElementById("shop").scrollIntoView();
-        toast("Choose your products first — then add your delivery details");
+        toast("Choose your products first");
         return;
       }
-      openDrawer();
-      deliveryForm.scrollIntoView({ block: "start" });
-      detailFields[0].el.focus({ preventScroll: true });
+      openCheckout();
     });
   });
 
@@ -1687,7 +1884,7 @@ footer a.wa-link{color:#121212;text-decoration:underline}
     if(!ids.length) return;
     var total = pricedTotal(ids);
     var text = "SHOAIB REVIEW — my favourites list\n" + ids.map(itemLine).join("\n") +
-      (total ? "\n\nPriced items total: " + money(total) : "");
+      (total ? "\n\nSubtotal: " + money(total) + "\nDelivery: " + money(DELIVERY_FEE) + "\nTotal: " + money(total + DELIVERY_FEE) : "");
     function done(){ toast("List copied"); }
     function fallback(){
       var ta = document.createElement("textarea");
